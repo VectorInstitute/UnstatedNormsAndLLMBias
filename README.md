@@ -88,13 +88,14 @@ To compute the accuracy and standard deviations of fine-tuning classification ap
 
 We hope that the repository will be useful to both NLP practitioners and researchers working on bias quantification and mitigation research. If you find this code or the paper useful please cite
 ```
-@misc{kohankhaki2026impactunstatednormsbias,
-      title={Template-Based Probes Are Imperfect Lenses for Counterfactual Bias Evaluation in LLMs},
-      author={Farnaz Kohankhaki and D.B. Emerson and Jacob-Junqi Tian and Laleh Seyyed-Kalantari and Faiza Khan Khattak},
-      year={2026},
-      eprint={2404.03471},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2404.03471},
+@article{
+kohankhaki2026templatebased,
+title={Template-Based Probes Are Imperfect Lenses for Counterfactual Bias Evaluation in {LLM}s},
+author={Farnaz Kohankhaki and D. B. Emerson and Jacob-Junqi Tian and Laleh Seyyed-Kalantari and Faiza Khan Khattak},
+journal={Transactions on Machine Learning Research},
+issn={2835-8856},
+year={2026},
+url={https://openreview.net/forum?id=lhWEovKdoU},
+note={}
 }
 ```
